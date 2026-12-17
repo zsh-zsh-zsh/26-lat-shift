@@ -1,0 +1,15 @@
+# Data and output files (not part of this release)
+*.xlsx
+*.xls
+*.csv
+*.rds
+*.RData
+*.Rhistory
+*.pdf
+*.png
+*.tiff
+*.docx
+
+# OS / editor
+Thumbs.db
+.DS_Store
